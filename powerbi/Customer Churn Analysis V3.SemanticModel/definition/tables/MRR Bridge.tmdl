@@ -1,0 +1,21 @@
+table 'MRR Bridge'
+	lineageTag: cd61ce29-a4f4-4195-9f3a-5818a6b865c8
+
+	column Step
+		dataType: string
+		lineageTag: 85b28687-3c3c-4acc-8e85-f6791c33e5da
+		summarizeBy: none
+		sourceColumn: [Step]
+		sortByColumn: Sort
+
+	column Sort
+		dataType: int64
+		isHidden
+		lineageTag: 7b090719-4405-446b-8d98-805a4aac4761
+		summarizeBy: none
+		sourceColumn: [Sort]
+
+	partition 'MRR Bridge' = calculated
+		mode: import
+		source = DATATABLE("Step", STRING, "Sort", INTEGER, {{"Start", 1}, {"Churned", 2}, {"Joined", 3}})
+

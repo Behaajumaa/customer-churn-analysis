@@ -1,0 +1,553 @@
+{
+ "kpi": {
+  "customers": 7043,
+  "churned": 1869,
+  "stayed": 4720,
+  "joined": 454,
+  "churn_rate": 26.5,
+  "revenue_total": 21371132.0,
+  "revenue_lost": 3684460.0,
+  "mrr_lost": 139113.0,
+  "mrr_total": 456113.0,
+  "avg_tenure_churned": 18.0,
+  "avg_tenure_stayed": 41.0,
+  "avg_monthly_churned": 74.43,
+  "avg_monthly_stayed": 62.98,
+  "revenue_lost_pct": 17.2,
+  "mrr_lost_pct": 30.5
+ },
+ "category": {
+  "Competitor": 841,
+  "Dissatisfaction": 321,
+  "Attitude": 314,
+  "Price": 211,
+  "Other": 182
+ },
+ "reasons": {
+  "Competitor | Competitor had better devices": 313,
+  "Competitor | Competitor made better offer": 311,
+  "Attitude | Attitude of support person": 220,
+  "Other | Don't know": 130,
+  "Competitor | Competitor offered more data": 117,
+  "Competitor | Competitor offered higher download speeds": 100,
+  "Attitude | Attitude of service provider": 94,
+  "Price | Price too high": 78,
+  "Dissatisfaction | Product dissatisfaction": 77,
+  "Dissatisfaction | Network reliability": 72,
+  "Price | Long distance charges": 64,
+  "Dissatisfaction | Service dissatisfaction": 63,
+  "Other | Moved": 46,
+  "Price | Extra data charges": 39,
+  "Dissatisfaction | Limited range of services": 37,
+  "Dissatisfaction | Poor expertise of online support": 31,
+  "Price | Lack of affordable download/upload speed": 30,
+  "Dissatisfaction | Lack of self-service on Website": 29,
+  "Dissatisfaction | Poor expertise of phone support": 12,
+  "Other | Deceased": 6
+ },
+ "contract": {
+  "Month-to-Month": {
+   "customers": 3610,
+   "churned": 1655,
+   "rate": 45.8
+  },
+  "One Year": {
+   "customers": 1550,
+   "churned": 166,
+   "rate": 10.7
+  },
+  "Two Year": {
+   "customers": 1883,
+   "churned": 48,
+   "rate": 2.5
+  }
+ },
+ "internet_type": {
+  "Cable": {
+   "customers": 830,
+   "churned": 213,
+   "rate": 25.7
+  },
+  "DSL": {
+   "customers": 1652,
+   "churned": 307,
+   "rate": 18.6
+  },
+  "Fiber Optic": {
+   "customers": 3035,
+   "churned": 1236,
+   "rate": 40.7
+  },
+  "No Internet": {
+   "customers": 1526,
+   "churned": 113,
+   "rate": 7.4
+  }
+ },
+ "offer": {
+  "No Offer": {
+   "customers": 3877,
+   "churned": 1051,
+   "rate": 27.1
+  },
+  "Offer A": {
+   "customers": 520,
+   "churned": 35,
+   "rate": 6.7
+  },
+  "Offer B": {
+   "customers": 824,
+   "churned": 101,
+   "rate": 12.3
+  },
+  "Offer C": {
+   "customers": 415,
+   "churned": 95,
+   "rate": 22.9
+  },
+  "Offer D": {
+   "customers": 602,
+   "churned": 161,
+   "rate": 26.7
+  },
+  "Offer E": {
+   "customers": 805,
+   "churned": 426,
+   "rate": 52.9
+  }
+ },
+ "payment": {
+  "Bank Withdrawal": {
+   "customers": 3909,
+   "churned": 1329,
+   "rate": 34.0
+  },
+  "Credit Card": {
+   "customers": 2749,
+   "churned": 398,
+   "rate": 14.5
+  },
+  "Mailed Check": {
+   "customers": 385,
+   "churned": 142,
+   "rate": 36.9
+  }
+ },
+ "age_group": {
+  "19-29": {
+   "customers": 1401,
+   "churned": 304,
+   "rate": 21.7
+  },
+  "30-39": {
+   "customers": 1266,
+   "churned": 309,
+   "rate": 24.4
+  },
+  "40-49": {
+   "customers": 1342,
+   "churned": 318,
+   "rate": 23.7
+  },
+  "50-59": {
+   "customers": 1252,
+   "churned": 307,
+   "rate": 24.5
+  },
+  "60-69": {
+   "customers": 1004,
+   "churned": 307,
+   "rate": 30.6
+  },
+  "70-80": {
+   "customers": 778,
+   "churned": 324,
+   "rate": 41.6
+  }
+ },
+ "tenure_group": {
+  "0-6": {
+   "customers": 1470,
+   "churned": 784,
+   "rate": 53.3
+  },
+  "7-12": {
+   "customers": 716,
+   "churned": 253,
+   "rate": 35.3
+  },
+  "13-24": {
+   "customers": 1024,
+   "churned": 294,
+   "rate": 28.7
+  },
+  "25-36": {
+   "customers": 832,
+   "churned": 180,
+   "rate": 21.6
+  },
+  "37-48": {
+   "customers": 762,
+   "churned": 145,
+   "rate": 19.0
+  },
+  "49-60": {
+   "customers": 832,
+   "churned": 120,
+   "rate": 14.4
+  },
+  "61-72": {
+   "customers": 1407,
+   "churned": 93,
+   "rate": 6.6
+  }
+ },
+ "charge_band": {
+  "<30": {
+   "customers": 1652,
+   "churned": 161,
+   "rate": 9.7
+  },
+  "30-60": {
+   "customers": 1263,
+   "churned": 329,
+   "rate": 26.0
+  },
+  "60-90": {
+   "customers": 2389,
+   "churned": 808,
+   "rate": 33.8
+  },
+  "90+": {
+   "customers": 1739,
+   "churned": 571,
+   "rate": 32.8
+  }
+ },
+ "referrals": {
+  "None": {
+   "customers": 3821,
+   "churned": 1245,
+   "rate": 32.6
+  },
+  "1-2": {
+   "customers": 1322,
+   "churned": 533,
+   "rate": 40.3
+  },
+  "3+": {
+   "customers": 1900,
+   "churned": 91,
+   "rate": 4.8
+  }
+ },
+ "dependents": {
+  "Has dependents": {
+   "customers": 1627,
+   "churned": 106,
+   "rate": 6.5
+  },
+  "No dependents": {
+   "customers": 5416,
+   "churned": 1763,
+   "rate": 32.6
+  }
+ },
+ "married": {
+  "No": {
+   "customers": 3641,
+   "churned": 1200,
+   "rate": 33.0
+  },
+  "Yes": {
+   "customers": 3402,
+   "churned": 669,
+   "rate": 19.7
+  }
+ },
+ "tech_support": {
+  "No": {
+   "customers": 3473,
+   "churned": 1446,
+   "rate": 41.6
+  },
+  "No Internet": {
+   "customers": 1526,
+   "churned": 113,
+   "rate": 7.4
+  },
+  "Yes": {
+   "customers": 2044,
+   "churned": 310,
+   "rate": 15.2
+  }
+ },
+ "security": {
+  "No": {
+   "customers": 3498,
+   "churned": 1461,
+   "rate": 41.8
+  },
+  "No Internet": {
+   "customers": 1526,
+   "churned": 113,
+   "rate": 7.4
+  },
+  "Yes": {
+   "customers": 2019,
+   "churned": 295,
+   "rate": 14.6
+  }
+ },
+ "unlimited": {
+  "No": {
+   "customers": 772,
+   "churned": 254,
+   "rate": 32.9
+  },
+  "No Internet": {
+   "customers": 1526,
+   "churned": 113,
+   "rate": 7.4
+  },
+  "Yes": {
+   "customers": 4745,
+   "churned": 1502,
+   "rate": 31.7
+  }
+ },
+ "heat_contract_internet": {
+  "Month-to-Month": {
+   "Cable": 44.21,
+   "DSL": 33.29,
+   "Fiber Optic": 58.82,
+   "No Internet": 19.11
+  },
+  "One Year": {
+   "Cable": 12.04,
+   "DSL": 8.87,
+   "Fiber Optic": 16.7,
+   "No Internet": 2.46
+  },
+  "Two Year": {
+   "Cable": 1.39,
+   "DSL": 1.96,
+   "Fiber Optic": 5.48,
+   "No Internet": 0.78
+  }
+ },
+ "tenure_curve": {
+  "1": 62.0,
+  "2": 51.7,
+  "3": 47.0,
+  "4": 47.2,
+  "5": 48.1,
+  "6": 36.4,
+  "7": 38.9,
+  "8": 34.1,
+  "9": 38.7,
+  "10": 35.4,
+  "11": 31.3,
+  "12": 32.5,
+  "13": 34.9,
+  "14": 31.6,
+  "15": 37.4,
+  "16": 35.0,
+  "17": 29.9,
+  "18": 24.7,
+  "19": 26.0,
+  "20": 25.4,
+  "21": 27.0,
+  "22": 30.0,
+  "23": 15.3,
+  "24": 24.5,
+  "25": 29.1,
+  "26": 19.0,
+  "27": 18.1,
+  "28": 21.1,
+  "29": 20.8,
+  "30": 22.2,
+  "31": 24.6,
+  "32": 27.5,
+  "33": 21.9,
+  "34": 18.5,
+  "35": 17.0,
+  "36": 20.0,
+  "37": 23.1,
+  "38": 22.0,
+  "39": 25.0,
+  "40": 20.3,
+  "41": 20.0,
+  "42": 21.5,
+  "43": 23.1,
+  "44": 11.8,
+  "45": 9.8,
+  "46": 16.2,
+  "47": 20.6,
+  "48": 14.1,
+  "49": 22.7,
+  "50": 14.7,
+  "51": 11.8,
+  "52": 10.0,
+  "53": 20.0,
+  "54": 19.1,
+  "55": 14.1,
+  "56": 12.5,
+  "57": 12.3,
+  "58": 16.4,
+  "59": 13.3,
+  "60": 7.9,
+  "61": 10.5,
+  "62": 7.1,
+  "63": 5.6,
+  "64": 5.0,
+  "65": 11.8,
+  "66": 14.6,
+  "67": 10.2,
+  "68": 9.0,
+  "69": 8.4,
+  "70": 9.2,
+  "71": 3.5,
+  "72": 1.7
+ },
+ "top_cities_churned": {
+  "San Diego": {
+   "customers": 285,
+   "churned": 185,
+   "lat": 32.841,
+   "lon": -117.166,
+   "rate": 64.9
+  },
+  "Los Angeles": {
+   "customers": 293,
+   "churned": 78,
+   "lat": 34.042,
+   "lon": -118.3,
+   "rate": 26.6
+  },
+  "San Francisco": {
+   "customers": 104,
+   "churned": 31,
+   "lat": 37.77,
+   "lon": -122.432,
+   "rate": 29.8
+  },
+  "San Jose": {
+   "customers": 112,
+   "churned": 29,
+   "lat": 37.309,
+   "lon": -121.86,
+   "rate": 25.9
+  },
+  "Sacramento": {
+   "customers": 108,
+   "churned": 26,
+   "lat": 38.571,
+   "lon": -121.439,
+   "rate": 24.1
+  },
+  "Fallbrook": {
+   "customers": 43,
+   "churned": 26,
+   "lat": 33.363,
+   "lon": -117.3,
+   "rate": 60.5
+  },
+  "Temecula": {
+   "customers": 38,
+   "churned": 22,
+   "lat": 33.507,
+   "lon": -117.058,
+   "rate": 57.9
+  },
+  "Escondido": {
+   "customers": 51,
+   "churned": 16,
+   "lat": 33.137,
+   "lon": -116.999,
+   "rate": 31.4
+  },
+  "Long Beach": {
+   "customers": 60,
+   "churned": 15,
+   "lat": 33.797,
+   "lon": -118.162,
+   "rate": 25.0
+  },
+  "Oakland": {
+   "customers": 52,
+   "churned": 13,
+   "lat": 37.795,
+   "lon": -122.219,
+   "rate": 25.0
+  }
+ },
+ "top_cities_rate_min30": {
+  "San Diego": {
+   "customers": 285,
+   "churned": 185,
+   "lat": 32.841,
+   "lon": -117.166,
+   "rate": 64.9
+  },
+  "Fallbrook": {
+   "customers": 43,
+   "churned": 26,
+   "lat": 33.363,
+   "lon": -117.3,
+   "rate": 60.5
+  },
+  "Temecula": {
+   "customers": 38,
+   "churned": 22,
+   "lat": 33.507,
+   "lon": -117.058,
+   "rate": 57.9
+  },
+  "Glendale": {
+   "customers": 40,
+   "churned": 13,
+   "lat": 34.163,
+   "lon": -118.254,
+   "rate": 32.5
+  },
+  "Escondido": {
+   "customers": 51,
+   "churned": 16,
+   "lat": 33.137,
+   "lon": -116.999,
+   "rate": 31.4
+  }
+ },
+ "san_diego_competitor": 152,
+ "scatter_means": {
+  "Churned": {
+   "Tenure in Months": 18.0,
+   "Monthly Charge": 74.4
+  },
+  "Joined": {
+   "Tenure in Months": 1.7,
+   "Monthly Charge": 43.5
+  },
+  "Stayed": {
+   "Tenure in Months": 41.0,
+   "Monthly Charge": 63.0
+  }
+ },
+ "revenue_parts": {
+  "Total Charges": 16060725.0,
+  "Total Refunds": 13820.0,
+  "Total Extra Data Charges": 48320.0,
+  "Total Long Distance Charges": 5275906.0,
+  "Total Revenue": 21371132.0
+ },
+ "risk_segment": {
+  "customers": 1583,
+  "rate": 62.3,
+  "share_of_churn": 52.8
+ },
+ "at_risk_active": {
+  "customers": 597,
+  "mrr": 51072.0
+ }
+}

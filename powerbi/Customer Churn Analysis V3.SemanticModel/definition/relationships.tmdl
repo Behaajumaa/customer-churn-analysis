@@ -1,0 +1,5 @@
+relationship Customers_ContractFilter
+	toCardinality: many
+	fromColumn: Customers.Contract
+	toColumn: 'Contract Filter'.Contract
+

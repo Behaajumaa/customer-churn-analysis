@@ -1,0 +1,28 @@
+table 'Contract Filter'
+	lineageTag: c252d68c-c2ed-4601-9bd3-094f55354bb6
+
+	column Option
+		dataType: string
+		lineageTag: 7d339eb1-4f93-4f6b-a2ba-9887f92519b2
+		summarizeBy: none
+		sourceColumn: [Option]
+		sortByColumn: Sort
+
+	column Contract
+		dataType: string
+		isHidden
+		lineageTag: 24bd7ea8-a1cc-4976-a8c2-62f81d2b793f
+		summarizeBy: none
+		sourceColumn: [Contract]
+
+	column Sort
+		dataType: int64
+		isHidden
+		lineageTag: a2305537-ecdf-4eb7-8ef9-a6cd75836cb0
+		summarizeBy: none
+		sourceColumn: [Sort]
+
+	partition 'Contract Filter' = calculated
+		mode: import
+		source = DATATABLE("Option", STRING, "Contract", STRING, "Sort", INTEGER, {{"All", "Month-to-Month", 0}, {"All", "One Year", 0}, {"All", "Two Year", 0}, {"Monthly", "Month-to-Month", 1}, {"1 yr", "One Year", 2}, {"2 yr", "Two Year", 3}})
+

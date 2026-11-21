@@ -1,0 +1,69 @@
+{
+  "name": "Blue Orange Alert v3",
+  "dataColors": [
+    "#2196F3",
+    "#F4511E",
+    "#0D47A1",
+    "#64B5F6",
+    "#90CAF9",
+    "#FF8A65",
+    "#E3F2FD",
+    "#5F6B7A"
+  ],
+  "foreground": "#0B1F3A",
+  "foregroundNeutralSecondary": "#5F6B7A",
+  "background": "#FFFFFF",
+  "backgroundLight": "#E3F2FD",
+  "tableAccent": "#2196F3",
+  "good": "#0D47A1",
+  "bad": "#F4511E",
+  "neutral": "#90CAF9",
+  "textClasses": {
+    "callout": {
+      "fontSize": 20,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#FFFFFF"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B1F3A"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#5F6B7A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

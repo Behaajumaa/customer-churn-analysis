@@ -1,0 +1,25 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "1.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "customers.contract_short": {
+			      "Binding": {
+			        "ConceptualEntity": "Customers",
+			        "ConceptualProperty": "Contract Short"
+			      },
+			      "State": "Generated"
+			    },
+			    "customers.internet_short": {
+			      "Binding": {
+			        "ConceptualEntity": "Customers",
+			        "ConceptualProperty": "Internet Short"
+			      },
+			      "State": "Generated"
+			    }
+			  }
+			}
+		contentType: json
+
