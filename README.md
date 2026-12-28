@@ -1,3 +1,5 @@
+<img src="brand/header.webp" width="100%" alt="Customer churn analysis: month-to-month customers leave most. 89% of customers who left had a month-to-month contract.">
+
 # Project 02 — Customer Churn Analysis
 
 **Business question:** Which customers is the telecom company losing, why, and where should retention money go first?
@@ -139,3 +141,9 @@ charts        report charts (PNG)
 design        Power BI background (PNG, SVG)
 powerbi       Power BI project (PBIP)
 ```
+
+---
+
+<a href="https://behaajumaa.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/mark-dark.svg"><img src="brand/mark-light.svg" width="28" alt="Behaa Jumaa logo"></picture></a>
+
+**Behaa Jumaa**, data analyst. [Portfolio](https://behaajumaa.github.io/) · [LinkedIn](https://www.linkedin.com/in/behaa-jumaa/) · [More projects](https://github.com/Behaajumaa)
